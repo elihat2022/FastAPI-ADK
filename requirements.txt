@@ -2,3 +2,5 @@ google-adk
 fastapi[all]
 pydantic
 python-dotenv
+uvicorn
+requests
